@@ -43,10 +43,10 @@ Download the APK from [Releases](https://github.com/skarodwex/FloatMonitor/relea
 - **Phone:** open the APK and allow installing unknown apps if asked.
 - **Watch:** sideload the watch APK, for example with `adb install` over Wireless debugging.
 
-[View the VirusTotal report](https://www.virustotal.com/gui/file/4c627b60feebaaf2a204a44e30b79226ffd9408d896b0fd05d4771369ea9c082)
+[View the VirusTotal report](https://www.virustotal.com/gui/file/26523a2eb84b71de3d52de580318bea282d93e00b71b6dd69ac3e1af6258f114?nocache=1)
 
 SHA-256 of the scanned file:
-`4c627b60feebaaf2a204a44e30b79226ffd9408d896b0fd05d4771369ea9c082`
+`26523a2eb84b71de3d52de580318bea282d93e00b71b6dd69ac3e1af6258f114`
 
 ## Use
 1. Close other Onewheel apps. The board accepts one connection, so use phone **or** watch.
