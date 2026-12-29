@@ -2,10 +2,10 @@
 <p align="center"><img src="docs/logo.png" width="180" alt="FloatMonitor logo"></p>
 
 <h1 align="center">FloatMonitor</h1>
-<p align="center">A small, unofficial Onewheel monitor for Android and Wear OS.</p>
+<p align="center">A small, unofficial Onewheel App for Android and Wear OS. Created with Claude and GPT</p>
 
 > **Status:** tested only on a Onewheel Pint with an Android phone and watch.
-> Not affiliated with or endorsed by Future Motion. Use at your own risk.
+> Not affiliated with or endorsed by Future Motion.
 
 ## Features
 - Speed and segmented battery gauge
@@ -55,3 +55,4 @@ Speed is calculated from wheel RPM and current is approximate. Don't rely on eit
 Protocol knowledge comes from community projects such as
 [OWCE](https://github.com/OnewheelCommunityEdition/OWCE_App) and
 [pOnewheel](https://github.com/ponewheel/android-ponewheel).
+Code comes from Claude AI, logo from ChatGPT
